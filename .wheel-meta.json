@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1135,
+  "structure": "umbrella",
+  "slug": "bestsydneyrestaurants-107",
+  "project": "restaurants-sydney-glossary-ec65a2e994b78949f9251993cc9a2f01a54",
+  "parent_t1_ref": "bestsydneyrestaurants-153",
+  "node_role": "feeder",
+  "money_target": "bestsydneyrestaurants.com.au",
+  "primary_kw": "restaurants sydney glossary",
+  "intended_url": "https://aumedia.neocities.org/restaurants-sydney-glossary-ec65a2e994b78949f9251993cc9a2f01a54/",
+  "tier": "T2",
+  "writeback_nonce": "19187857ee9ca141",
+  "links": [
+    {
+      "target_url": "http://restaurants-sydney-planning-guide-bff6ae204ffc6db05e0910fb1c2a2.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this restaurants sydney planning guide resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
